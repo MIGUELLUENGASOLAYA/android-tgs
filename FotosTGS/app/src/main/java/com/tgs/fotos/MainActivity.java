@@ -1,6 +1,8 @@
 package com.tgs.fotos;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -20,5 +22,16 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        // Trae los botones del XML
+        Button btnTomarFoto = findViewById(R.id.btnTomarFoto);
+        Button btnListado = findViewById(R.id.btnListado);
+
+        // Al tocarlos, abre la pantalla correspondiente
+        btnTomarFoto.setOnClickListener(v ->
+                startActivity(new Intent(this, CamaraActivity.class)));
+
+        btnListado.setOnClickListener(v ->
+                startActivity(new Intent(this, ListadoActivity.class)));
     }
 }
