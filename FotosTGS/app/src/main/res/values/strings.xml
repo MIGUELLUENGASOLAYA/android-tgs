@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">FotosTGS</string>
+    <string name="menu_titulo">Menú</string>
+    <string name="menu_tomar_foto">Tomar Fotografía</string>
+    <string name="menu_listado">Listado de Fotos</string>
 </resources>

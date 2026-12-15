@@ -23,3 +23,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "FotosTGS"
+include(":app")
