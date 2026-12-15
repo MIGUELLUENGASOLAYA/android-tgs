@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ClimaTGS</string>
+    <string name="titulo">REST</string>
+    <string name="leer_rest">Leer REST</string>
+    <string name="sin_datos">Toca el botón para consultar el estado del tiempo</string>
+    <string name="leyendo">Leyendo…</string>
+    <string name="error_rest">No se pudo leer el servicio. Revisa la conexión a internet.</string>
+</resources>

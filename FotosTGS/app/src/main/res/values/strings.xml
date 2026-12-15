@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FotosTGS</string>
+    <string name="menu_titulo">Menú</string>
+    <string name="menu_tomar_foto">Tomar Fotografía</string>
+    <string name="menu_listado">Listado de Fotos</string>
+    <string name="camara_titulo">Cámara</string>
+    <string name="fotografia_titulo">Fotografía</string>
+    <string name="formulario_titulo">Formulario</string>
+    <string name="listado_titulo">Listado de fotos</string>
+    <string name="nombre">Nombre</string>
+    <string name="descripcion">Descripción</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="aceptar">Aceptar</string>
+</resources>
